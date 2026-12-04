@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition-transform duration-150 hover:-translate-y-0.5;
+  }
+  .card {
+    @apply rounded-card border border-line bg-white p-5 shadow-card;
+  }
+  .tag {
+    @apply rounded-full px-3 py-1 text-xs font-semibold;
+  }
+  .step {
+    @apply rounded-full px-3 py-1 text-xs font-semibold;
+  }
+}
